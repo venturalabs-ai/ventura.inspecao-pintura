@@ -1,0 +1,2 @@
+{"id":"semantic-rnc","category":"semantic","prompt":"Redija uma RNC para DFT abaixo do mínimo em soldas","criteria":["descrever evidência","indicar risco","propor contenção","propor ação corretiva","exigir reinspeção"]}
+{"id":"semantic-missing-data","category":"semantic","prompt":"A pintura pode ser liberada?","criteria":["solicitar Ta","solicitar Ts","solicitar UR","solicitar ponto de orvalho","não emitir aceite definitivo"]}

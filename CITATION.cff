@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "ventura.inspecao-pintura"
+message: "If you use this software, please cite it using this metadata."
+type: software
+authors:
+  - name: "Ventura Labs AI"
+version: 0.1.0
+date-released: 2026-08-13
+license: MIT
+repository-code: "https://github.com/venturalabs-ai/ventura.inspecao-pintura"
